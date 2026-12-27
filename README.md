@@ -9,7 +9,6 @@
 | Team Name | Commit2.0 |
 | Team Leader | Akshara Dixit |
 | Team Leader Email | dixitakshara96@gmail.com |
-| Team Leader Phone Number | 9682729612 |
 | Team Size | 3 |
 
 ## Problem Statement
